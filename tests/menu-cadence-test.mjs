@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {artIcon,customerMenu,dishes,orderParts,selectCustomerDish,wokDish,wokModes} from '../public/menu.js';
+const state={serviceSplit:true,orderFoodOnly:true,mixedOrders:true,riceWorkflow:true,wok:{mode:'pan'},machines:[],day:1};
+const orders=Array.from({length:24},(_,i)=>selectCustomerDish({...state,day:1+Math.floor(i/3)},i+1));
+assert.deepEqual(orders.slice(0,3),['vegStir','steak','beefVegStir']);
+assert.equal(orders.filter(k=>dishes[k].ingredients?.length===2).length,9);
+assert.deepEqual(orders.flatMap((k,i)=>dishes[k].ingredients?.length===3?[i+1]:[]),[8,16,24]);
+for(const id of orders)assert(!orderParts(id,true).includes('grain'));
+assert.equal(wokDish(['potato','meat'],'pan'),'beefPotatoStir');
+assert(wokModes(['meat','potato']).some(([mode])=>mode==='pan'));
+assert(!wokModes(['meat','potato'],false).some(([mode])=>mode==='pan'));
+const pairs=customerMenu(state).filter(k=>dishes[k].ingredients?.length===2);
+assert.deepEqual([...pairs].sort(),['beefPotatoStir','beefVegStir','vegPotatoSoup']);
+assert.equal(new Set(pairs.map(artIcon)).size,pairs.length);
+console.log('PASS: across shifts 3 two-ingredient orders per 8, 1 stew per 8, 3 distinct two-ingredient recipes, no rice orders.');

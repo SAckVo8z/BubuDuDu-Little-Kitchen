@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import {openDining,updateCustomer,customerAction} from '../customers.mjs';
+import {contextAction,wokDish,artIcon} from '../public/menu.js';
+const s={phase:'open',mode:'solo',outdoorQueue:true,slots:[null,null,null,null],layout:{},rotations:{},dirtyTables:[],machines:[],positions:[{x:4,y:8,dir:'down'}],hands:[null],tickets:[null],cash:200,sales:0,served:0};
+openDining(s);
+const queue=()=>s.guests.filter(g=>g.phase==='waiting');
+assert.equal(queue().length,3);
+assert.deepEqual(queue().map(g=>[g.x,g.y]),[[3,9],[4,9],[5,9]]);
+for(let i=0;i<30;i++)updateCustomer(s);
+assert(queue().every(g=>g.y===9));assert(!customerAction(s,0,2));
+s.positions[0]={x:3,y:8,dir:'up'};assert(!customerAction(s,0,1));
+s.positions[0].dir='down';assert.equal(contextAction(s,0).key,'guest-1');assert(customerAction(s,0,1));
+for(let i=0;i<4;i++)updateCustomer(s);assert.equal(s.guests[0].y,9,'waiting for chef to move');
+s.positions[0]={x:2,y:7,dir:'left'};
+for(let i=0;i<20;i++)updateCustomer(s);
+assert.equal(s.guests[0].phase,'ordered');assert.equal(s.guests[0].table,0);assert(queue().every(g=>g.y===9));
+assert.deepEqual(queue().slice(0,2).map(g=>g.x),[3,4]);
+s.hands[0]='meal-rice';assert(customerAction(s,0,1));assert(customerAction(s,0,1));
+let outside=false;
+for(let i=0;i<36;i++){updateCustomer(s);outside||=s.guests.some(g=>g.id===1&&g.phase==='leaving'&&g.y===9);}
+assert(outside);assert(!s.guests.some(g=>g.id===1));assert(queue().length>=2);
+assert.equal(wokDish(['meat','veg'],'pan'),'beefVegStir');
+assert.notEqual(artIcon('beefVegStir'),artIcon('vegSoup'));
+console.log('PASS: three queue at opening, only first admitted from the door, customer follows to table, uninvited guests stay outside, paid guest exits to sidewalk.');

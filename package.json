@@ -1,0 +1,17 @@
+{
+  "name": "little-kitchen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/asset-audit.mjs && node tests/wok-recipes-test.mjs && node tests/seating-test.mjs && node tests/outdoor-queue-test.mjs && node tests/rice-cooker-test.mjs && node tests/split-service-test.mjs && node tests/rush-menu-test.mjs",
+    "test:browser": "node tests/current-browser-test.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.56.0"
+  }
+}

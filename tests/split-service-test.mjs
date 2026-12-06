@@ -1,0 +1,42 @@
+import assert from 'node:assert/strict';
+import {customerAction,updateCustomer} from '../customers.mjs';
+import {contextAction,customerMenu,dishes,orderParts} from '../public/menu.js';
+const state=(serviceSplit=true,serviceAnyOrder=serviceSplit)=>{
+ const g={id:1,phase:'ordered',dish:'rice',table:0,x:1,y:7,patience:32,clock:0};
+ return {serviceSplit,serviceAnyOrder,phase:'open',positions:[{x:1,y:8,dir:'up'}],slots:[null,null,null,null],layout:{},machines:[],dirtyTables:[],hands:[null],tickets:[null],guests:[g],served:0,sales:0,cash:200,spawnClock:0,lost:0};
+};
+const offer=(s,held)=>{s.hands[0]=held;return customerAction(s,0,1);};
+const s=state(),g=s.guests[0];
+const old=state(true,false);assert(!offer(old,'soda'));assert.equal(old.hands[0],'soda');
+const drinkFirst=state(), d=drinkFirst.guests[0];
+drinkFirst.hands[0]='soda';assert.equal(contextAction(drinkFirst,0).label,'เสิร์ฟโซดา');
+assert(offer(drinkFirst,'soda'));assert.equal(d.drinkServed,true);assert(!d.foodServed);
+assert.equal(d.phase,'ordered');assert.equal(drinkFirst.served,0);assert.equal(drinkFirst.sales,0);
+assert(!offer(drinkFirst,'soda'));assert.equal(drinkFirst.hands[0],'soda');
+assert(offer(drinkFirst,'plated-rice'));assert.equal(d.phase,'bill');assert.equal(drinkFirst.served,1);
+assert(customerAction(drinkFirst,0,1));assert.equal(drinkFirst.sales,29);
+const foodOnly=state();foodOnly.orderFoodOnly=true;foodOnly.guests[0].dish='steak';
+assert(!offer(foodOnly,'soda'));assert.equal(contextAction(foodOnly,0).label,'โต๊ะนี้ไม่สั่งน้ำ');
+assert(offer(foodOnly,'plated-steak'));assert.equal(foodOnly.guests[0].phase,'bill');assert.equal(foodOnly.served,1);
+assert(customerAction(foodOnly,0,1));assert.equal(foodOnly.sales,dishes.steak.price);
+for(let day=1;day<=5;day++){
+ const menu=customerMenu({...foodOnly,day,riceWorkflow:true,wok:{mode:'pan'}});
+ assert(menu.includes('fries')&&menu.includes('steak')&&menu.includes('vegStir'));
+ for(const id of menu)assert(!orderParts(id,true).some(kind=>kind==='grain'||kind==='soda'));
+ if(day>=3)assert(menu.includes('beefStew'));
+}
+const drinkOnly=state();assert(offer(drinkOnly,'soda'));drinkOnly.guests[0].patience=1;drinkOnly.guests[0].clock=7;
+assert(updateCustomer(drinkOnly));assert.deepEqual(drinkOnly.dirtyTables,[]);
+assert(!offer(s,'plated-pizza'));assert.equal(s.hands[0],'plated-pizza');
+s.tickets[0]=1;assert(offer(s,'plated-rice'));assert.equal(s.hands[0],null);assert.equal(s.tickets[0],null);
+assert.equal(g.foodServed,true);assert.equal(g.drinkServed,undefined);
+assert.equal(g.phase,'ordered');assert.equal(s.served,0);assert.equal(s.sales,0);
+assert(!offer(s,'plated-rice'));assert.equal(s.hands[0],'plated-rice');assert.equal(s.dirtyTables.length,0);
+assert(offer(s,'soda'));assert.equal(g.drinkServed,true);assert.equal(g.phase,'bill');assert.equal(s.served,1);assert.equal(s.hands[0],null);
+assert(customerAction(s,0,1));assert.equal(s.sales,29);assert.equal(s.cash,229);assert.deepEqual(s.dirtyTables,[0]);
+const lost=state();assert(offer(lost,'plated-rice'));lost.guests[0].patience=1;lost.guests[0].clock=7;
+assert(updateCustomer(lost));assert.equal(lost.guests[0].phase,'leaving');assert.deepEqual(lost.dirtyTables,[0]);assert.equal(lost.served,0);
+updateCustomer(lost);assert.deepEqual(lost.dirtyTables,[0]);assert(customerAction(lost,0,null,0));assert.equal(lost.hands[0],'dirty');assert.deepEqual(lost.dirtyTables,[]);
+const legacy=state(false);assert(!offer(legacy,'plated-rice'));assert(offer(legacy,'meal-rice'));assert.equal(legacy.guests[0].phase,'bill');assert.equal(legacy.served,1);
+const inherited=state();assert(offer(inherited,'meal-rice'));assert.equal(inherited.guests[0].foodServed,true);assert.equal(inherited.guests[0].drinkServed,true);
+console.log('PASS: food or soda can be served first; wrong or duplicate items stay in hand; food-only excludes rice and soda; correct bills and plate recovery; legacy combos unaffected.');

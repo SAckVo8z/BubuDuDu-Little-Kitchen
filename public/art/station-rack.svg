@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 106" width="120" height="106" role="img" aria-label="ชั้นไม้เก็บจานสะอาดสองชั้น">
+ <defs>
+  <linearGradient id="rack-wood" x2="0" y2="1"><stop stop-color="#f2bd7b"/><stop offset="1" stop-color="#b77340"/></linearGradient>
+  <linearGradient id="rack-mint" x2="0" y2="1"><stop stop-color="#70c3ad"/><stop offset="1" stop-color="#339b91"/></linearGradient>
+ </defs>
+ <ellipse cx="60" cy="98" rx="48" ry="6" fill="#304c5538"/>
+ <g stroke="#4d5343" stroke-width="2" stroke-linejoin="round">
+  <path d="M21 13h77v77H21Z" fill="#91b49c"/>
+  <path d="M22 22h75v32H22Zm0 36h75v29H22Z" fill="#426e61" stroke="none"/>
+  <path d="m14 19 9-9h80l5 8v8H14Z" fill="url(#rack-wood)"/>
+  <path d="M14 18h94v10H14Z" fill="url(#rack-mint)"/>
+  <path d="M17 27h8v69h-8Zm80 0h8v69h-8Z" fill="url(#rack-wood)"/>
+  <path d="m15 50 8-8h76l8 8v8H15Z" fill="#f8dfac"/>
+  <path d="M15 50h92v8H15Z" fill="url(#rack-mint)"/>
+  <path d="m15 85 8-8h76l8 8v9H15Z" fill="#f8dfac"/>
+  <path d="M15 85h92v9H15Z" fill="url(#rack-mint)"/>
+ </g>
+ <g transform="translate(61 22)">
+  <rect x="-13" y="-8" width="26" height="15" rx="4" fill="#fff2d3" stroke="#546b60" stroke-width="1.4"/>
+  <ellipse rx="7" ry="5" fill="#fffdf0" stroke="#339b91" stroke-width="1.5"/>
+  <ellipse rx="4.5" ry="2.8" fill="none" stroke="#79ad96"/>
+ </g>
+ <path d="M20 31v16m0 15v20m80-51v16m0 15v20" stroke="#ffdda3" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

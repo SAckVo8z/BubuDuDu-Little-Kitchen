@@ -1,0 +1,2848 @@
+{
+  "summary": {
+    "archive": "/Users/sackvo8z/Documents/GitHub/Little Kitchen Archive",
+    "trash": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z",
+    "counts": {
+      "source": 3,
+      "duplicate": 13,
+      "retired duplicate runtime model": 2,
+      "historical source/references": 3,
+      "documentation": 2,
+      "delivered preview": 15,
+      "verified current preview": 5,
+      "test": 18,
+      "test helper": 1,
+      "replaceable test output": 404,
+      "obsolete local cache": 5
+    },
+    "bytesRemoved": 395693927
+  },
+  "moves": [
+    {
+      "from": "chef-art-v3/generate_chefs.py",
+      "to": "assets-source/chefs/generate_chefs.py",
+      "kind": "source",
+      "bytes": 8264
+    },
+    {
+      "from": "chef-art-v3/inspect_profiles.py",
+      "to": "assets-source/chefs/inspect_profiles.py",
+      "kind": "source",
+      "bytes": 3326
+    },
+    {
+      "from": "art-next/real3d/generate_props.py",
+      "to": "assets-source/props/generate_props.py",
+      "kind": "source",
+      "bytes": 11114
+    },
+    {
+      "from": "chef-art-v3/bubu.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/chef-art-v3/bubu.glb",
+      "kind": "duplicate",
+      "bytes": 483612
+    },
+    {
+      "from": "chef-art-v3/dudu.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/chef-art-v3/dudu.glb",
+      "kind": "duplicate",
+      "bytes": 486836
+    },
+    {
+      "from": "art-next/real3d/door-entrance.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/door-entrance.glb",
+      "kind": "duplicate",
+      "bytes": 96164
+    },
+    {
+      "from": "art-next/real3d/door-exit.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/door-exit.glb",
+      "kind": "duplicate",
+      "bytes": 96180
+    },
+    {
+      "from": "art-next/real3d/fryer.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/fryer.glb",
+      "kind": "duplicate",
+      "bytes": 178412
+    },
+    {
+      "from": "art-next/real3d/grill.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/grill.glb",
+      "kind": "duplicate",
+      "bytes": 267716
+    },
+    {
+      "from": "art-next/real3d/oven.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/oven.glb",
+      "kind": "duplicate",
+      "bytes": 130248
+    },
+    {
+      "from": "art-next/real3d/rice-cooker.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/rice-cooker.glb",
+      "kind": "duplicate",
+      "bytes": 199944
+    },
+    {
+      "from": "art-next/real3d/serving-pass.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/serving-pass.glb",
+      "kind": "duplicate",
+      "bytes": 44932
+    },
+    {
+      "from": "art-next/real3d/soda.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/soda.glb",
+      "kind": "duplicate",
+      "bytes": 141848
+    },
+    {
+      "from": "art-next/real3d/table-two-seat.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/table-two-seat.glb",
+      "kind": "duplicate",
+      "bytes": 223492
+    },
+    {
+      "from": "art-next/real3d/washer.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/washer.glb",
+      "kind": "duplicate",
+      "bytes": 174136
+    },
+    {
+      "from": "art-next/real3d/wok.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/art-next/real3d/wok.glb",
+      "kind": "duplicate",
+      "bytes": 195760
+    },
+    {
+      "from": "public/models/partition-pass.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/public/models/partition-pass.glb",
+      "kind": "retired duplicate runtime model",
+      "bytes": 133316
+    },
+    {
+      "from": "public/models/partition-wall.glb",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/public/models/partition-wall.glb",
+      "kind": "retired duplicate runtime model",
+      "bytes": 76900
+    },
+    {
+      "from": "art-next",
+      "to": "/Users/sackvo8z/Documents/GitHub/Little Kitchen Archive/art-next",
+      "kind": "historical source/references",
+      "bytes": 2544257
+    },
+    {
+      "from": "chef-art-v3",
+      "to": "/Users/sackvo8z/Documents/GitHub/Little Kitchen Archive/chef-art-v3",
+      "kind": "historical source/references",
+      "bytes": 487346
+    },
+    {
+      "from": ".tools/reference-review.FTquFV",
+      "to": "/Users/sackvo8z/Documents/GitHub/Little Kitchen Archive/reference-review.FTquFV",
+      "kind": "historical source/references",
+      "bytes": 4200611
+    },
+    {
+      "from": "GAME_DESIGN.md",
+      "to": "docs/GAME_DESIGN.md",
+      "kind": "documentation",
+      "bytes": 11189
+    },
+    {
+      "from": "PROJECT_UPDATE.md",
+      "to": "docs/PROJECT_UPDATE.md",
+      "kind": "documentation",
+      "bytes": 73510
+    },
+    {
+      "from": "Little-Kitchen-chop-to-table.mp4",
+      "to": "docs/previews/Little-Kitchen-chop-to-table.mp4",
+      "kind": "delivered preview",
+      "bytes": 1688667
+    },
+    {
+      "from": "Little-Kitchen-comparison.png",
+      "to": "docs/previews/Little-Kitchen-comparison.png",
+      "kind": "delivered preview",
+      "bytes": 731088
+    },
+    {
+      "from": "Little-Kitchen-counter-comparison.png",
+      "to": "docs/previews/Little-Kitchen-counter-comparison.png",
+      "kind": "delivered preview",
+      "bytes": 261695
+    },
+    {
+      "from": "Little-Kitchen-held-items.png",
+      "to": "docs/previews/Little-Kitchen-held-items.png",
+      "kind": "delivered preview",
+      "bytes": 432582
+    },
+    {
+      "from": "Little-Kitchen-high-camera-service.png",
+      "to": "docs/previews/Little-Kitchen-high-camera-service.png",
+      "kind": "delivered preview",
+      "bytes": 152712
+    },
+    {
+      "from": "Little-Kitchen-landscape.png",
+      "to": "docs/previews/Little-Kitchen-landscape.png",
+      "kind": "delivered preview",
+      "bytes": 179016
+    },
+    {
+      "from": "Little-Kitchen-materials.png",
+      "to": "docs/previews/Little-Kitchen-materials.png",
+      "kind": "delivered preview",
+      "bytes": 429318
+    },
+    {
+      "from": "Little-Kitchen-order-cards.png",
+      "to": "docs/previews/Little-Kitchen-order-cards.png",
+      "kind": "delivered preview",
+      "bytes": 540081
+    },
+    {
+      "from": "Little-Kitchen-service-sequence.png",
+      "to": "docs/previews/Little-Kitchen-service-sequence.png",
+      "kind": "delivered preview",
+      "bytes": 459035
+    },
+    {
+      "from": "Little-Kitchen-service.png",
+      "to": "docs/previews/Little-Kitchen-service.png",
+      "kind": "delivered preview",
+      "bytes": 184422
+    },
+    {
+      "from": "Little-Kitchen-side.png",
+      "to": "docs/previews/Little-Kitchen-side.png",
+      "kind": "delivered preview",
+      "bytes": 177956
+    },
+    {
+      "from": "Little-Kitchen-station-states.png",
+      "to": "docs/previews/Little-Kitchen-station-states.png",
+      "kind": "delivered preview",
+      "bytes": 306240
+    },
+    {
+      "from": "Little-Kitchen-targets.png",
+      "to": "docs/previews/Little-Kitchen-targets.png",
+      "kind": "delivered preview",
+      "bytes": 435037
+    },
+    {
+      "from": "Little-Kitchen-touch-3d.png",
+      "to": "docs/previews/Little-Kitchen-touch-3d.png",
+      "kind": "delivered preview",
+      "bytes": 152268
+    },
+    {
+      "from": "Little-Kitchen-wide.png",
+      "to": "docs/previews/Little-Kitchen-wide.png",
+      "kind": "delivered preview",
+      "bytes": 261814
+    },
+    {
+      "from": ".tools/little-kitchen-divider-v2.png",
+      "to": "docs/previews/little-kitchen-divider-v2.png",
+      "kind": "verified current preview",
+      "bytes": 532825
+    },
+    {
+      "from": ".tools/little-kitchen-run-puff.png",
+      "to": "docs/previews/little-kitchen-run-puff.png",
+      "kind": "verified current preview",
+      "bytes": 536391
+    },
+    {
+      "from": ".tools/wok-riceMix.png",
+      "to": "docs/previews/wok-riceMix.png",
+      "kind": "verified current preview",
+      "bytes": 209804
+    },
+    {
+      "from": ".tools/wok-riceVegMeat.png",
+      "to": "docs/previews/wok-riceVegMeat.png",
+      "kind": "verified current preview",
+      "bytes": 209462
+    },
+    {
+      "from": ".tools/wok-ricePotato.png",
+      "to": "docs/previews/wok-ricePotato.png",
+      "kind": "verified current preview",
+      "bytes": 209812
+    },
+    {
+      "from": "carry-review.mjs",
+      "to": "tests/carry-review.mjs",
+      "kind": "test",
+      "bytes": 3732
+    },
+    {
+      "from": "carry-room-test.mjs",
+      "to": "tests/carry-room-test.mjs",
+      "kind": "test",
+      "bytes": 1845
+    },
+    {
+      "from": "carry-transfer-test.mjs",
+      "to": "tests/carry-transfer-test.mjs",
+      "kind": "test",
+      "bytes": 1928
+    },
+    {
+      "from": "counter-edge-test.mjs",
+      "to": "tests/counter-edge-test.mjs",
+      "kind": "test",
+      "bytes": 3935
+    },
+    {
+      "from": "interaction-test.mjs",
+      "to": "tests/interaction-test.mjs",
+      "kind": "test",
+      "bytes": 5046
+    },
+    {
+      "from": "lobby-test.mjs",
+      "to": "tests/lobby-test.mjs",
+      "kind": "test",
+      "bytes": 2719
+    },
+    {
+      "from": "mobile-input-test.mjs",
+      "to": "tests/mobile-input-test.mjs",
+      "kind": "test",
+      "bytes": 5639
+    },
+    {
+      "from": "order-art-test.mjs",
+      "to": "tests/order-art-test.mjs",
+      "kind": "test",
+      "bytes": 3516
+    },
+    {
+      "from": "render-test.mjs",
+      "to": "tests/render-test.mjs",
+      "kind": "test",
+      "bytes": 7084
+    },
+    {
+      "from": "seating-test.mjs",
+      "to": "tests/seating-test.mjs",
+      "kind": "test",
+      "bytes": 1728
+    },
+    {
+      "from": "service-test.mjs",
+      "to": "tests/service-test.mjs",
+      "kind": "test",
+      "bytes": 6175
+    },
+    {
+      "from": "shop-transaction-test.mjs",
+      "to": "tests/shop-transaction-test.mjs",
+      "kind": "test",
+      "bytes": 3365
+    },
+    {
+      "from": "smoke.mjs",
+      "to": "tests/smoke.mjs",
+      "kind": "test",
+      "bytes": 11410
+    },
+    {
+      "from": "station-resume-test.mjs",
+      "to": "tests/station-resume-test.mjs",
+      "kind": "test",
+      "bytes": 2579
+    },
+    {
+      "from": "station-review.mjs",
+      "to": "tests/station-review.mjs",
+      "kind": "test",
+      "bytes": 3603
+    },
+    {
+      "from": "target-style-test.mjs",
+      "to": "tests/target-style-test.mjs",
+      "kind": "test",
+      "bytes": 2119
+    },
+    {
+      "from": "touch-shift-test.mjs",
+      "to": "tests/touch-shift-test.mjs",
+      "kind": "test",
+      "bytes": 10212
+    },
+    {
+      "from": "wok-recipes-test.mjs",
+      "to": "tests/wok-recipes-test.mjs",
+      "kind": "test",
+      "bytes": 2123
+    },
+    {
+      "from": ".tools/capture-lift.mjs",
+      "to": "tests/capture-lift.mjs",
+      "kind": "test helper",
+      "bytes": 2553
+    },
+    {
+      "from": ".tools/Little-Kitchen-held-items.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/Little-Kitchen-held-items.png",
+      "kind": "replaceable test output",
+      "bytes": 234055
+    },
+    {
+      "from": ".tools/Little-Kitchen-materials.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/Little-Kitchen-materials.png",
+      "kind": "replaceable test output",
+      "bytes": 193592
+    },
+    {
+      "from": ".tools/Little-Kitchen-order-cards.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/Little-Kitchen-order-cards.png",
+      "kind": "replaceable test output",
+      "bytes": 181511
+    },
+    {
+      "from": ".tools/Little-Kitchen-overhead-items-earlier.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/Little-Kitchen-overhead-items-earlier.png",
+      "kind": "replaceable test output",
+      "bytes": 427215
+    },
+    {
+      "from": ".tools/Little-Kitchen-overhead-items.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/Little-Kitchen-overhead-items.png",
+      "kind": "replaceable test output",
+      "bytes": 216202
+    },
+    {
+      "from": ".tools/Little-Kitchen-service-sequence.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/Little-Kitchen-service-sequence.png",
+      "kind": "replaceable test output",
+      "bytes": 245843
+    },
+    {
+      "from": ".tools/Little-Kitchen-station-states.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/Little-Kitchen-station-states.png",
+      "kind": "replaceable test output",
+      "bytes": 132559
+    },
+    {
+      "from": ".tools/Little-Kitchen-targets.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/Little-Kitchen-targets.png",
+      "kind": "replaceable test output",
+      "bytes": 210067
+    },
+    {
+      "from": ".tools/before-expansion.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/before-expansion.png",
+      "kind": "replaceable test output",
+      "bytes": 168720
+    },
+    {
+      "from": ".tools/cafe-final.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/cafe-final.png",
+      "kind": "replaceable test output",
+      "bytes": 145418
+    },
+    {
+      "from": ".tools/cafe-landscape.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/cafe-landscape.png",
+      "kind": "replaceable test output",
+      "bytes": 144548
+    },
+    {
+      "from": ".tools/camera-high-front.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/camera-high-front.png",
+      "kind": "replaceable test output",
+      "bytes": 148168
+    },
+    {
+      "from": ".tools/camera-high-side.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/camera-high-side.png",
+      "kind": "replaceable test output",
+      "bytes": 147346
+    },
+    {
+      "from": ".tools/check-front.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/check-front.png",
+      "kind": "replaceable test output",
+      "bytes": 147777
+    },
+    {
+      "from": ".tools/check-side.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/check-side.png",
+      "kind": "replaceable test output",
+      "bytes": 141328
+    },
+    {
+      "from": ".tools/chef-selection.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/chef-selection.png",
+      "kind": "replaceable test output",
+      "bytes": 31283
+    },
+    {
+      "from": ".tools/comparison-thumb.jpg",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/comparison-thumb.jpg",
+      "kind": "replaceable test output",
+      "bytes": 129079
+    },
+    {
+      "from": ".tools/counter-connected.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/counter-connected.png",
+      "kind": "replaceable test output",
+      "bytes": 169231
+    },
+    {
+      "from": ".tools/counter-edge-results.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/counter-edge-results.json",
+      "kind": "replaceable test output",
+      "bytes": 2258
+    },
+    {
+      "from": ".tools/counter-separated.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/counter-separated.png",
+      "kind": "replaceable test output",
+      "bytes": 171013
+    },
+    {
+      "from": ".tools/current-front.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/current-front.png",
+      "kind": "replaceable test output",
+      "bytes": 147117
+    },
+    {
+      "from": ".tools/current-side.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/current-side.png",
+      "kind": "replaceable test output",
+      "bytes": 144020
+    },
+    {
+      "from": ".tools/depth-cafe.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/depth-cafe.png",
+      "kind": "replaceable test output",
+      "bytes": 139592
+    },
+    {
+      "from": ".tools/final-front.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/final-front.png",
+      "kind": "replaceable test output",
+      "bytes": 179016
+    },
+    {
+      "from": ".tools/final-quarter.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/final-quarter.png",
+      "kind": "replaceable test output",
+      "bytes": 178796
+    },
+    {
+      "from": ".tools/final-side.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/final-side.png",
+      "kind": "replaceable test output",
+      "bytes": 177956
+    },
+    {
+      "from": ".tools/go-releases.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/go-releases.json",
+      "kind": "replaceable test output",
+      "bytes": 22898
+    },
+    {
+      "from": ".tools/godot-release.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/godot-release.json",
+      "kind": "replaceable test output",
+      "bytes": 58354
+    },
+    {
+      "from": ".tools/hat-preview.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/hat-preview.png",
+      "kind": "replaceable test output",
+      "bytes": 145168
+    },
+    {
+      "from": ".tools/high-camera-door.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/high-camera-door.png",
+      "kind": "replaceable test output",
+      "bytes": 241039
+    },
+    {
+      "from": ".tools/immersive.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/immersive.png",
+      "kind": "replaceable test output",
+      "bytes": 131796
+    },
+    {
+      "from": ".tools/lift-bubu-lift-bubu-prep-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-bubu-prep-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11120
+    },
+    {
+      "from": ".tools/lift-bubu-lift-bubu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-bubu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11489
+    },
+    {
+      "from": ".tools/lift-bubu-lift-chop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-chop.png",
+      "kind": "replaceable test output",
+      "bytes": 247908
+    },
+    {
+      "from": ".tools/lift-bubu-lift-cook.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-cook.png",
+      "kind": "replaceable test output",
+      "bytes": 252047
+    },
+    {
+      "from": ".tools/lift-bubu-lift-dudu-dirty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-dudu-dirty.png",
+      "kind": "replaceable test output",
+      "bytes": 10545
+    },
+    {
+      "from": ".tools/lift-bubu-lift-dudu-meal-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-dudu-meal-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 11054
+    },
+    {
+      "from": ".tools/lift-bubu-lift-dudu-plate.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-dudu-plate.png",
+      "kind": "replaceable test output",
+      "bytes": 9797
+    },
+    {
+      "from": ".tools/lift-bubu-lift-dudu-plated-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-dudu-plated-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 11115
+    },
+    {
+      "from": ".tools/lift-bubu-lift-eat.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-eat.png",
+      "kind": "replaceable test output",
+      "bytes": 217445
+    },
+    {
+      "from": ".tools/lift-bubu-lift-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-full.png",
+      "kind": "replaceable test output",
+      "bytes": 228841
+    },
+    {
+      "from": ".tools/lift-bubu-lift-moving.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-moving.png",
+      "kind": "replaceable test output",
+      "bytes": 216307
+    },
+    {
+      "from": ".tools/lift-bubu-lift-pour.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-pour.png",
+      "kind": "replaceable test output",
+      "bytes": 252001
+    },
+    {
+      "from": ".tools/lift-bubu-lift-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 251830
+    },
+    {
+      "from": ".tools/lift-bubu-lift-scoop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-scoop.png",
+      "kind": "replaceable test output",
+      "bytes": 229962
+    },
+    {
+      "from": ".tools/lift-bubu-lift-served.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-bubu-lift-served.png",
+      "kind": "replaceable test output",
+      "bytes": 217537
+    },
+    {
+      "from": ".tools/lift-dudu-lift-bubu-dirty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-bubu-dirty.png",
+      "kind": "replaceable test output",
+      "bytes": 10345
+    },
+    {
+      "from": ".tools/lift-dudu-lift-bubu-meal-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-bubu-meal-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10609
+    },
+    {
+      "from": ".tools/lift-dudu-lift-bubu-plate.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-bubu-plate.png",
+      "kind": "replaceable test output",
+      "bytes": 9891
+    },
+    {
+      "from": ".tools/lift-dudu-lift-bubu-plated-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-bubu-plated-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10432
+    },
+    {
+      "from": ".tools/lift-dudu-lift-chop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-chop.png",
+      "kind": "replaceable test output",
+      "bytes": 212555
+    },
+    {
+      "from": ".tools/lift-dudu-lift-cook.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-cook.png",
+      "kind": "replaceable test output",
+      "bytes": 227801
+    },
+    {
+      "from": ".tools/lift-dudu-lift-dudu-prep-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-dudu-prep-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11288
+    },
+    {
+      "from": ".tools/lift-dudu-lift-dudu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-dudu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11099
+    },
+    {
+      "from": ".tools/lift-dudu-lift-eat.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-eat.png",
+      "kind": "replaceable test output",
+      "bytes": 218647
+    },
+    {
+      "from": ".tools/lift-dudu-lift-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-full.png",
+      "kind": "replaceable test output",
+      "bytes": 229417
+    },
+    {
+      "from": ".tools/lift-dudu-lift-moving.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-moving.png",
+      "kind": "replaceable test output",
+      "bytes": 217381
+    },
+    {
+      "from": ".tools/lift-dudu-lift-pour.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-pour.png",
+      "kind": "replaceable test output",
+      "bytes": 227428
+    },
+    {
+      "from": ".tools/lift-dudu-lift-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 227555
+    },
+    {
+      "from": ".tools/lift-dudu-lift-scoop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-scoop.png",
+      "kind": "replaceable test output",
+      "bytes": 230891
+    },
+    {
+      "from": ".tools/lift-dudu-lift-served.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-dudu-lift-served.png",
+      "kind": "replaceable test output",
+      "bytes": 218348
+    },
+    {
+      "from": ".tools/lift-exchange-bubu-soda.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-exchange-bubu-soda.png",
+      "kind": "replaceable test output",
+      "bytes": 10247
+    },
+    {
+      "from": ".tools/lift-exchange-dudu-soda.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-exchange-dudu-soda.png",
+      "kind": "replaceable test output",
+      "bytes": 11296
+    },
+    {
+      "from": ".tools/lift-film-chop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-chop.png",
+      "kind": "replaceable test output",
+      "bytes": 241680
+    },
+    {
+      "from": ".tools/lift-film-cook.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-cook.png",
+      "kind": "replaceable test output",
+      "bytes": 250780
+    },
+    {
+      "from": ".tools/lift-film-dudu-dirty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-dudu-dirty.png",
+      "kind": "replaceable test output",
+      "bytes": 10383
+    },
+    {
+      "from": ".tools/lift-film-dudu-meal-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-dudu-meal-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10835
+    },
+    {
+      "from": ".tools/lift-film-dudu-plate.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-dudu-plate.png",
+      "kind": "replaceable test output",
+      "bytes": 10176
+    },
+    {
+      "from": ".tools/lift-film-dudu-plated-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-dudu-plated-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 11091
+    },
+    {
+      "from": ".tools/lift-film-dudu-prep-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-dudu-prep-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11273
+    },
+    {
+      "from": ".tools/lift-film-dudu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-dudu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11673
+    },
+    {
+      "from": ".tools/lift-film-eat.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-eat.png",
+      "kind": "replaceable test output",
+      "bytes": 245560
+    },
+    {
+      "from": ".tools/lift-film-front-chop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-chop.png",
+      "kind": "replaceable test output",
+      "bytes": 241721
+    },
+    {
+      "from": ".tools/lift-film-front-cook.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-cook.png",
+      "kind": "replaceable test output",
+      "bytes": 251890
+    },
+    {
+      "from": ".tools/lift-film-front-dudu-dirty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-dudu-dirty.png",
+      "kind": "replaceable test output",
+      "bytes": 10357
+    },
+    {
+      "from": ".tools/lift-film-front-dudu-meal-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-dudu-meal-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10374
+    },
+    {
+      "from": ".tools/lift-film-front-dudu-plate.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-dudu-plate.png",
+      "kind": "replaceable test output",
+      "bytes": 10247
+    },
+    {
+      "from": ".tools/lift-film-front-dudu-plated-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-dudu-plated-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10645
+    },
+    {
+      "from": ".tools/lift-film-front-dudu-prep-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-dudu-prep-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11268
+    },
+    {
+      "from": ".tools/lift-film-front-dudu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-dudu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11153
+    },
+    {
+      "from": ".tools/lift-film-front-eat.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-eat.png",
+      "kind": "replaceable test output",
+      "bytes": 246577
+    },
+    {
+      "from": ".tools/lift-film-front-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-full.png",
+      "kind": "replaceable test output",
+      "bytes": 252201
+    },
+    {
+      "from": ".tools/lift-film-front-moving.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-moving.png",
+      "kind": "replaceable test output",
+      "bytes": 247891
+    },
+    {
+      "from": ".tools/lift-film-front-pour.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-pour.png",
+      "kind": "replaceable test output",
+      "bytes": 251730
+    },
+    {
+      "from": ".tools/lift-film-front-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 251681
+    },
+    {
+      "from": ".tools/lift-film-front-scoop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-scoop.png",
+      "kind": "replaceable test output",
+      "bytes": 253268
+    },
+    {
+      "from": ".tools/lift-film-front-served.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-front-served.png",
+      "kind": "replaceable test output",
+      "bytes": 246749
+    },
+    {
+      "from": ".tools/lift-film-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-full.png",
+      "kind": "replaceable test output",
+      "bytes": 251883
+    },
+    {
+      "from": ".tools/lift-film-moving.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-moving.png",
+      "kind": "replaceable test output",
+      "bytes": 245541
+    },
+    {
+      "from": ".tools/lift-film-pour.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-pour.png",
+      "kind": "replaceable test output",
+      "bytes": 250842
+    },
+    {
+      "from": ".tools/lift-film-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 250470
+    },
+    {
+      "from": ".tools/lift-film-scoop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-scoop.png",
+      "kind": "replaceable test output",
+      "bytes": 253321
+    },
+    {
+      "from": ".tools/lift-film-served.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-film-served.png",
+      "kind": "replaceable test output",
+      "bytes": 245712
+    },
+    {
+      "from": ".tools/lift-final-prep-table-bubu-prep-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-bubu-prep-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11051
+    },
+    {
+      "from": ".tools/lift-final-prep-table-bubu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-bubu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11037
+    },
+    {
+      "from": ".tools/lift-final-prep-table-chop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-chop.png",
+      "kind": "replaceable test output",
+      "bytes": 216557
+    },
+    {
+      "from": ".tools/lift-final-prep-table-cook.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-cook.png",
+      "kind": "replaceable test output",
+      "bytes": 226654
+    },
+    {
+      "from": ".tools/lift-final-prep-table-dudu-dirty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-dudu-dirty.png",
+      "kind": "replaceable test output",
+      "bytes": 10416
+    },
+    {
+      "from": ".tools/lift-final-prep-table-dudu-meal-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-dudu-meal-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10524
+    },
+    {
+      "from": ".tools/lift-final-prep-table-dudu-plate.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-dudu-plate.png",
+      "kind": "replaceable test output",
+      "bytes": 10102
+    },
+    {
+      "from": ".tools/lift-final-prep-table-dudu-plated-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-dudu-plated-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10580
+    },
+    {
+      "from": ".tools/lift-final-prep-table-eat.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-eat.png",
+      "kind": "replaceable test output",
+      "bytes": 218596
+    },
+    {
+      "from": ".tools/lift-final-prep-table-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-full.png",
+      "kind": "replaceable test output",
+      "bytes": 229428
+    },
+    {
+      "from": ".tools/lift-final-prep-table-moving.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-moving.png",
+      "kind": "replaceable test output",
+      "bytes": 218400
+    },
+    {
+      "from": ".tools/lift-final-prep-table-pour.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-pour.png",
+      "kind": "replaceable test output",
+      "bytes": 226129
+    },
+    {
+      "from": ".tools/lift-final-prep-table-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 226412
+    },
+    {
+      "from": ".tools/lift-final-prep-table-scoop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-scoop.png",
+      "kind": "replaceable test output",
+      "bytes": 230948
+    },
+    {
+      "from": ".tools/lift-final-prep-table-served.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-final-prep-table-served.png",
+      "kind": "replaceable test output",
+      "bytes": 218239
+    },
+    {
+      "from": ".tools/lift-front-carry-bubu-prep-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-bubu-prep-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11207
+    },
+    {
+      "from": ".tools/lift-front-carry-bubu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-bubu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11100
+    },
+    {
+      "from": ".tools/lift-front-carry-chop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-chop.png",
+      "kind": "replaceable test output",
+      "bytes": 216356
+    },
+    {
+      "from": ".tools/lift-front-carry-cook.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-cook.png",
+      "kind": "replaceable test output",
+      "bytes": 227702
+    },
+    {
+      "from": ".tools/lift-front-carry-dudu-dirty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-dudu-dirty.png",
+      "kind": "replaceable test output",
+      "bytes": 10387
+    },
+    {
+      "from": ".tools/lift-front-carry-dudu-meal-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-dudu-meal-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10621
+    },
+    {
+      "from": ".tools/lift-front-carry-dudu-plate.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-dudu-plate.png",
+      "kind": "replaceable test output",
+      "bytes": 10119
+    },
+    {
+      "from": ".tools/lift-front-carry-dudu-plated-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-dudu-plated-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10584
+    },
+    {
+      "from": ".tools/lift-front-carry-dudu-prep-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-dudu-prep-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11267
+    },
+    {
+      "from": ".tools/lift-front-carry-dudu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-dudu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11327
+    },
+    {
+      "from": ".tools/lift-front-carry-eat.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-eat.png",
+      "kind": "replaceable test output",
+      "bytes": 218707
+    },
+    {
+      "from": ".tools/lift-front-carry-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-full.png",
+      "kind": "replaceable test output",
+      "bytes": 229119
+    },
+    {
+      "from": ".tools/lift-front-carry-moving.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-moving.png",
+      "kind": "replaceable test output",
+      "bytes": 217288
+    },
+    {
+      "from": ".tools/lift-front-carry-pour.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-pour.png",
+      "kind": "replaceable test output",
+      "bytes": 227491
+    },
+    {
+      "from": ".tools/lift-front-carry-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 227446
+    },
+    {
+      "from": ".tools/lift-front-carry-scoop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-scoop.png",
+      "kind": "replaceable test output",
+      "bytes": 230469
+    },
+    {
+      "from": ".tools/lift-front-carry-served.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-carry-served.png",
+      "kind": "replaceable test output",
+      "bytes": 218355
+    },
+    {
+      "from": ".tools/lift-front-dudu-soda.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-dudu-soda.png",
+      "kind": "replaceable test output",
+      "bytes": 12300
+    },
+    {
+      "from": ".tools/lift-front-service-bubu-prep-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-bubu-prep-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11203
+    },
+    {
+      "from": ".tools/lift-front-service-bubu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-bubu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11194
+    },
+    {
+      "from": ".tools/lift-front-service-chop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-chop.png",
+      "kind": "replaceable test output",
+      "bytes": 247896
+    },
+    {
+      "from": ".tools/lift-front-service-cook.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-cook.png",
+      "kind": "replaceable test output",
+      "bytes": 253012
+    },
+    {
+      "from": ".tools/lift-front-service-dudu-dirty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-dudu-dirty.png",
+      "kind": "replaceable test output",
+      "bytes": 10746
+    },
+    {
+      "from": ".tools/lift-front-service-dudu-meal-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-dudu-meal-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10582
+    },
+    {
+      "from": ".tools/lift-front-service-dudu-plate.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-dudu-plate.png",
+      "kind": "replaceable test output",
+      "bytes": 10127
+    },
+    {
+      "from": ".tools/lift-front-service-dudu-plated-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-dudu-plated-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10548
+    },
+    {
+      "from": ".tools/lift-front-service-eat.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-eat.png",
+      "kind": "replaceable test output",
+      "bytes": 218631
+    },
+    {
+      "from": ".tools/lift-front-service-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-full.png",
+      "kind": "replaceable test output",
+      "bytes": 227824
+    },
+    {
+      "from": ".tools/lift-front-service-moving.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-moving.png",
+      "kind": "replaceable test output",
+      "bytes": 216511
+    },
+    {
+      "from": ".tools/lift-front-service-pour.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-pour.png",
+      "kind": "replaceable test output",
+      "bytes": 252868
+    },
+    {
+      "from": ".tools/lift-front-service-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 252788
+    },
+    {
+      "from": ".tools/lift-front-service-scoop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-scoop.png",
+      "kind": "replaceable test output",
+      "bytes": 229524
+    },
+    {
+      "from": ".tools/lift-front-service-served.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-service-served.png",
+      "kind": "replaceable test output",
+      "bytes": 218360
+    },
+    {
+      "from": ".tools/lift-front-soda-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-front-soda-full.png",
+      "kind": "replaceable test output",
+      "bytes": 213955
+    },
+    {
+      "from": ".tools/lift-menu-bubu-prep-meat.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-bubu-prep-meat.png",
+      "kind": "replaceable test output",
+      "bytes": 9545
+    },
+    {
+      "from": ".tools/lift-menu-bubu-prep-potato.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-bubu-prep-potato.png",
+      "kind": "replaceable test output",
+      "bytes": 9565
+    },
+    {
+      "from": ".tools/lift-menu-bubu-prep-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-bubu-prep-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 9573
+    },
+    {
+      "from": ".tools/lift-menu-bubu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-bubu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 10620
+    },
+    {
+      "from": ".tools/lift-menu-dudu-meal-burger.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-meal-burger.png",
+      "kind": "replaceable test output",
+      "bytes": 11686
+    },
+    {
+      "from": ".tools/lift-menu-dudu-meal-fries.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-meal-fries.png",
+      "kind": "replaceable test output",
+      "bytes": 11519
+    },
+    {
+      "from": ".tools/lift-menu-dudu-meal-pizza.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-meal-pizza.png",
+      "kind": "replaceable test output",
+      "bytes": 11701
+    },
+    {
+      "from": ".tools/lift-menu-dudu-meal-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-meal-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 11792
+    },
+    {
+      "from": ".tools/lift-menu-dudu-plate.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-plate.png",
+      "kind": "replaceable test output",
+      "bytes": 9720
+    },
+    {
+      "from": ".tools/lift-menu-dudu-plated-burger.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-plated-burger.png",
+      "kind": "replaceable test output",
+      "bytes": 10930
+    },
+    {
+      "from": ".tools/lift-menu-dudu-plated-fries.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-plated-fries.png",
+      "kind": "replaceable test output",
+      "bytes": 11115
+    },
+    {
+      "from": ".tools/lift-menu-dudu-plated-pizza.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-plated-pizza.png",
+      "kind": "replaceable test output",
+      "bytes": 11245
+    },
+    {
+      "from": ".tools/lift-menu-dudu-plated-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-plated-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 10351
+    },
+    {
+      "from": ".tools/lift-menu-dudu-raw-meat.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-raw-meat.png",
+      "kind": "replaceable test output",
+      "bytes": 10763
+    },
+    {
+      "from": ".tools/lift-menu-dudu-raw-potato.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-raw-potato.png",
+      "kind": "replaceable test output",
+      "bytes": 11093
+    },
+    {
+      "from": ".tools/lift-menu-dudu-raw-veg.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-menu-dudu-raw-veg.png",
+      "kind": "replaceable test output",
+      "bytes": 11470
+    },
+    {
+      "from": ".tools/lift-reload-bubu-soda.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-reload-bubu-soda.png",
+      "kind": "replaceable test output",
+      "bytes": 10207
+    },
+    {
+      "from": ".tools/lift-side-dudu-soda.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-side-dudu-soda.png",
+      "kind": "replaceable test output",
+      "bytes": 12363
+    },
+    {
+      "from": ".tools/lift-side-soda-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/lift-side-soda-full.png",
+      "kind": "replaceable test output",
+      "bytes": 212003
+    },
+    {
+      "from": ".tools/mobile-input-trace.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/mobile-input-trace.json",
+      "kind": "replaceable test output",
+      "bytes": 5034
+    },
+    {
+      "from": ".tools/order-art-burger.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/order-art-burger.png",
+      "kind": "replaceable test output",
+      "bytes": 3781
+    },
+    {
+      "from": ".tools/order-art-fries.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/order-art-fries.png",
+      "kind": "replaceable test output",
+      "bytes": 3867
+    },
+    {
+      "from": ".tools/order-art-pizza.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/order-art-pizza.png",
+      "kind": "replaceable test output",
+      "bytes": 3034
+    },
+    {
+      "from": ".tools/order-art-rice.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/order-art-rice.png",
+      "kind": "replaceable test output",
+      "bytes": 3766
+    },
+    {
+      "from": ".tools/overlap-after-anchor.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/overlap-after-anchor.json",
+      "kind": "replaceable test output",
+      "bytes": 39
+    },
+    {
+      "from": ".tools/overlap-after.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/overlap-after.png",
+      "kind": "replaceable test output",
+      "bytes": 245954
+    },
+    {
+      "from": ".tools/overlap-before-anchor.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/overlap-before-anchor.json",
+      "kind": "replaceable test output",
+      "bytes": 39
+    },
+    {
+      "from": ".tools/overlap-before.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/overlap-before.png",
+      "kind": "replaceable test output",
+      "bytes": 141615
+    },
+    {
+      "from": ".tools/placement-preview.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/placement-preview.png",
+      "kind": "replaceable test output",
+      "bytes": 224376
+    },
+    {
+      "from": ".tools/reference-v2-landscape.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/reference-v2-landscape.png",
+      "kind": "replaceable test output",
+      "bytes": 142832
+    },
+    {
+      "from": ".tools/restaurant-final-narrow-plain.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-final-narrow-plain.png",
+      "kind": "replaceable test output",
+      "bytes": 145098
+    },
+    {
+      "from": ".tools/restaurant-final-narrow-textured.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-final-narrow-textured.png",
+      "kind": "replaceable test output",
+      "bytes": 218223
+    },
+    {
+      "from": ".tools/restaurant-final-wide-plain.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-final-wide-plain.png",
+      "kind": "replaceable test output",
+      "bytes": 142279
+    },
+    {
+      "from": ".tools/restaurant-final-wide-textured.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-final-wide-textured.png",
+      "kind": "replaceable test output",
+      "bytes": 240215
+    },
+    {
+      "from": ".tools/restaurant-narrow-plain.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-narrow-plain.png",
+      "kind": "replaceable test output",
+      "bytes": 145323
+    },
+    {
+      "from": ".tools/restaurant-narrow-textured.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-narrow-textured.png",
+      "kind": "replaceable test output",
+      "bytes": 218001
+    },
+    {
+      "from": ".tools/restaurant-proof-narrow-plain.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-proof-narrow-plain.png",
+      "kind": "replaceable test output",
+      "bytes": 126849
+    },
+    {
+      "from": ".tools/restaurant-proof-narrow-textured.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-proof-narrow-textured.png",
+      "kind": "replaceable test output",
+      "bytes": 209217
+    },
+    {
+      "from": ".tools/restaurant-proof-plain.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-proof-plain.png",
+      "kind": "replaceable test output",
+      "bytes": 152789
+    },
+    {
+      "from": ".tools/restaurant-proof-textured.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-proof-textured.png",
+      "kind": "replaceable test output",
+      "bytes": 249213
+    },
+    {
+      "from": ".tools/restaurant-solo-brown-plain.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-solo-brown-plain.png",
+      "kind": "replaceable test output",
+      "bytes": 152331
+    },
+    {
+      "from": ".tools/restaurant-solo-brown-textured.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-solo-brown-textured.png",
+      "kind": "replaceable test output",
+      "bytes": 244929
+    },
+    {
+      "from": ".tools/restaurant-wide-plain.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-wide-plain.png",
+      "kind": "replaceable test output",
+      "bytes": 142262
+    },
+    {
+      "from": ".tools/restaurant-wide-textured.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/restaurant-wide-textured.png",
+      "kind": "replaceable test output",
+      "bytes": 239731
+    },
+    {
+      "from": ".tools/service3d.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/service3d.png",
+      "kind": "replaceable test output",
+      "bytes": 154213
+    },
+    {
+      "from": ".tools/station-final-narrow-rice-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-rice-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 19480
+    },
+    {
+      "from": ".tools/station-final-narrow-rice-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-rice-full.png",
+      "kind": "replaceable test output",
+      "bytes": 220773
+    },
+    {
+      "from": ".tools/station-final-narrow-rice-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-rice-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19806
+    },
+    {
+      "from": ".tools/station-final-narrow-rice-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-rice-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 19847
+    },
+    {
+      "from": ".tools/station-final-narrow-rice-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-rice-working.png",
+      "kind": "replaceable test output",
+      "bytes": 20133
+    },
+    {
+      "from": ".tools/station-final-narrow-sink-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-sink-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 21810
+    },
+    {
+      "from": ".tools/station-final-narrow-sink-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-sink-full.png",
+      "kind": "replaceable test output",
+      "bytes": 219218
+    },
+    {
+      "from": ".tools/station-final-narrow-sink-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-sink-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 22360
+    },
+    {
+      "from": ".tools/station-final-narrow-sink-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-sink-working.png",
+      "kind": "replaceable test output",
+      "bytes": 22604
+    },
+    {
+      "from": ".tools/station-final-narrow-soda-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-soda-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 18997
+    },
+    {
+      "from": ".tools/station-final-narrow-soda-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-soda-full.png",
+      "kind": "replaceable test output",
+      "bytes": 209272
+    },
+    {
+      "from": ".tools/station-final-narrow-soda-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-soda-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19279
+    },
+    {
+      "from": ".tools/station-final-narrow-soda-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-soda-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 19092
+    },
+    {
+      "from": ".tools/station-final-narrow-soda-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-narrow-soda-working.png",
+      "kind": "replaceable test output",
+      "bytes": 19410
+    },
+    {
+      "from": ".tools/station-final-wide-rice-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-rice-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 19069
+    },
+    {
+      "from": ".tools/station-final-wide-rice-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-rice-full.png",
+      "kind": "replaceable test output",
+      "bytes": 248232
+    },
+    {
+      "from": ".tools/station-final-wide-rice-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-rice-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19568
+    },
+    {
+      "from": ".tools/station-final-wide-rice-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-rice-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 19512
+    },
+    {
+      "from": ".tools/station-final-wide-rice-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-rice-working.png",
+      "kind": "replaceable test output",
+      "bytes": 19793
+    },
+    {
+      "from": ".tools/station-final-wide-sink-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-sink-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 21711
+    },
+    {
+      "from": ".tools/station-final-wide-sink-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-sink-full.png",
+      "kind": "replaceable test output",
+      "bytes": 221684
+    },
+    {
+      "from": ".tools/station-final-wide-sink-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-sink-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 22281
+    },
+    {
+      "from": ".tools/station-final-wide-sink-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-sink-working.png",
+      "kind": "replaceable test output",
+      "bytes": 22571
+    },
+    {
+      "from": ".tools/station-final-wide-soda-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-soda-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 19017
+    },
+    {
+      "from": ".tools/station-final-wide-soda-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-soda-full.png",
+      "kind": "replaceable test output",
+      "bytes": 241975
+    },
+    {
+      "from": ".tools/station-final-wide-soda-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-soda-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19374
+    },
+    {
+      "from": ".tools/station-final-wide-soda-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-soda-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 19209
+    },
+    {
+      "from": ".tools/station-final-wide-soda-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-final-wide-soda-working.png",
+      "kind": "replaceable test output",
+      "bytes": 19393
+    },
+    {
+      "from": ".tools/station-narrow-rice-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-rice-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 18977
+    },
+    {
+      "from": ".tools/station-narrow-rice-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-rice-full.png",
+      "kind": "replaceable test output",
+      "bytes": 218848
+    },
+    {
+      "from": ".tools/station-narrow-rice-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-rice-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19178
+    },
+    {
+      "from": ".tools/station-narrow-rice-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-rice-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 19429
+    },
+    {
+      "from": ".tools/station-narrow-rice-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-rice-working.png",
+      "kind": "replaceable test output",
+      "bytes": 19177
+    },
+    {
+      "from": ".tools/station-narrow-sink-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-sink-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 21755
+    },
+    {
+      "from": ".tools/station-narrow-sink-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-sink-full.png",
+      "kind": "replaceable test output",
+      "bytes": 218163
+    },
+    {
+      "from": ".tools/station-narrow-sink-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-sink-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 22117
+    },
+    {
+      "from": ".tools/station-narrow-sink-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-sink-working.png",
+      "kind": "replaceable test output",
+      "bytes": 22000
+    },
+    {
+      "from": ".tools/station-narrow-soda-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-soda-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 18363
+    },
+    {
+      "from": ".tools/station-narrow-soda-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-soda-full.png",
+      "kind": "replaceable test output",
+      "bytes": 206569
+    },
+    {
+      "from": ".tools/station-narrow-soda-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-soda-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 18422
+    },
+    {
+      "from": ".tools/station-narrow-soda-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-soda-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 18517
+    },
+    {
+      "from": ".tools/station-narrow-soda-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-narrow-soda-working.png",
+      "kind": "replaceable test output",
+      "bytes": 18615
+    },
+    {
+      "from": ".tools/station-proof-narrow-rice-collected.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-rice-collected.png",
+      "kind": "replaceable test output",
+      "bytes": 19144
+    },
+    {
+      "from": ".tools/station-proof-narrow-rice-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-rice-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 19207
+    },
+    {
+      "from": ".tools/station-proof-narrow-rice-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-rice-full.png",
+      "kind": "replaceable test output",
+      "bytes": 227151
+    },
+    {
+      "from": ".tools/station-proof-narrow-rice-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-rice-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19488
+    },
+    {
+      "from": ".tools/station-proof-narrow-rice-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-rice-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 19658
+    },
+    {
+      "from": ".tools/station-proof-narrow-rice-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-rice-working.png",
+      "kind": "replaceable test output",
+      "bytes": 19790
+    },
+    {
+      "from": ".tools/station-proof-narrow-sink-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-sink-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 21897
+    },
+    {
+      "from": ".tools/station-proof-narrow-sink-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-sink-full.png",
+      "kind": "replaceable test output",
+      "bytes": 226236
+    },
+    {
+      "from": ".tools/station-proof-narrow-sink-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-sink-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 22495
+    },
+    {
+      "from": ".tools/station-proof-narrow-sink-washed.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-sink-washed.png",
+      "kind": "replaceable test output",
+      "bytes": 22030
+    },
+    {
+      "from": ".tools/station-proof-narrow-sink-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-sink-working.png",
+      "kind": "replaceable test output",
+      "bytes": 22830
+    },
+    {
+      "from": ".tools/station-proof-narrow-soda-collected.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-soda-collected.png",
+      "kind": "replaceable test output",
+      "bytes": 19187
+    },
+    {
+      "from": ".tools/station-proof-narrow-soda-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-soda-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 18995
+    },
+    {
+      "from": ".tools/station-proof-narrow-soda-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-soda-full.png",
+      "kind": "replaceable test output",
+      "bytes": 214631
+    },
+    {
+      "from": ".tools/station-proof-narrow-soda-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-soda-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19250
+    },
+    {
+      "from": ".tools/station-proof-narrow-soda-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-soda-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 18926
+    },
+    {
+      "from": ".tools/station-proof-narrow-soda-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-narrow-soda-working.png",
+      "kind": "replaceable test output",
+      "bytes": 19280
+    },
+    {
+      "from": ".tools/station-proof-rice-collected.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-rice-collected.png",
+      "kind": "replaceable test output",
+      "bytes": 19043
+    },
+    {
+      "from": ".tools/station-proof-rice-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-rice-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 18975
+    },
+    {
+      "from": ".tools/station-proof-rice-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-rice-full.png",
+      "kind": "replaceable test output",
+      "bytes": 251294
+    },
+    {
+      "from": ".tools/station-proof-rice-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-rice-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19369
+    },
+    {
+      "from": ".tools/station-proof-rice-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-rice-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 19343
+    },
+    {
+      "from": ".tools/station-proof-rice-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-rice-working.png",
+      "kind": "replaceable test output",
+      "bytes": 19513
+    },
+    {
+      "from": ".tools/station-proof-sink-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-sink-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 21926
+    },
+    {
+      "from": ".tools/station-proof-sink-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-sink-full.png",
+      "kind": "replaceable test output",
+      "bytes": 249965
+    },
+    {
+      "from": ".tools/station-proof-sink-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-sink-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 22436
+    },
+    {
+      "from": ".tools/station-proof-sink-washed.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-sink-washed.png",
+      "kind": "replaceable test output",
+      "bytes": 21873
+    },
+    {
+      "from": ".tools/station-proof-sink-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-sink-working.png",
+      "kind": "replaceable test output",
+      "bytes": 22583
+    },
+    {
+      "from": ".tools/station-proof-soda-collected.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-soda-collected.png",
+      "kind": "replaceable test output",
+      "bytes": 18923
+    },
+    {
+      "from": ".tools/station-proof-soda-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-soda-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 18899
+    },
+    {
+      "from": ".tools/station-proof-soda-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-soda-full.png",
+      "kind": "replaceable test output",
+      "bytes": 244840
+    },
+    {
+      "from": ".tools/station-proof-soda-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-soda-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19223
+    },
+    {
+      "from": ".tools/station-proof-soda-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-soda-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 18958
+    },
+    {
+      "from": ".tools/station-proof-soda-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-proof-soda-working.png",
+      "kind": "replaceable test output",
+      "bytes": 19180
+    },
+    {
+      "from": ".tools/station-solo-brown-rice-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-rice-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 19019
+    },
+    {
+      "from": ".tools/station-solo-brown-rice-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-rice-full.png",
+      "kind": "replaceable test output",
+      "bytes": 246278
+    },
+    {
+      "from": ".tools/station-solo-brown-rice-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-rice-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 19216
+    },
+    {
+      "from": ".tools/station-solo-brown-rice-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-rice-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 19376
+    },
+    {
+      "from": ".tools/station-solo-brown-rice-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-rice-working.png",
+      "kind": "replaceable test output",
+      "bytes": 19408
+    },
+    {
+      "from": ".tools/station-solo-brown-sink-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-sink-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 21691
+    },
+    {
+      "from": ".tools/station-solo-brown-sink-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-sink-full.png",
+      "kind": "replaceable test output",
+      "bytes": 245456
+    },
+    {
+      "from": ".tools/station-solo-brown-sink-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-sink-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 22008
+    },
+    {
+      "from": ".tools/station-solo-brown-sink-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-sink-working.png",
+      "kind": "replaceable test output",
+      "bytes": 22211
+    },
+    {
+      "from": ".tools/station-solo-brown-soda-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-soda-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 18853
+    },
+    {
+      "from": ".tools/station-solo-brown-soda-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-soda-full.png",
+      "kind": "replaceable test output",
+      "bytes": 240723
+    },
+    {
+      "from": ".tools/station-solo-brown-soda-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-soda-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 18829
+    },
+    {
+      "from": ".tools/station-solo-brown-soda-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-soda-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 18767
+    },
+    {
+      "from": ".tools/station-solo-brown-soda-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-solo-brown-soda-working.png",
+      "kind": "replaceable test output",
+      "bytes": 18915
+    },
+    {
+      "from": ".tools/station-trace-final-narrow-0.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-final-narrow-0.json",
+      "kind": "replaceable test output",
+      "bytes": 4987
+    },
+    {
+      "from": ".tools/station-trace-final-wide-0.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-final-wide-0.json",
+      "kind": "replaceable test output",
+      "bytes": 4990
+    },
+    {
+      "from": ".tools/station-trace-final-wide-1.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-final-wide-1.json",
+      "kind": "replaceable test output",
+      "bytes": 4987
+    },
+    {
+      "from": ".tools/station-trace-narrow-0.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-narrow-0.json",
+      "kind": "replaceable test output",
+      "bytes": 4990
+    },
+    {
+      "from": ".tools/station-trace-proof-0.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-proof-0.json",
+      "kind": "replaceable test output",
+      "bytes": 4990
+    },
+    {
+      "from": ".tools/station-trace-proof-narrow-0.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-proof-narrow-0.json",
+      "kind": "replaceable test output",
+      "bytes": 4990
+    },
+    {
+      "from": ".tools/station-trace-proof-narrow-1.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-proof-narrow-1.json",
+      "kind": "replaceable test output",
+      "bytes": 4990
+    },
+    {
+      "from": ".tools/station-trace-solo-brown-0.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-solo-brown-0.json",
+      "kind": "replaceable test output",
+      "bytes": 4984
+    },
+    {
+      "from": ".tools/station-trace-wide-0.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-wide-0.json",
+      "kind": "replaceable test output",
+      "bytes": 4989
+    },
+    {
+      "from": ".tools/station-trace-wide-1.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-trace-wide-1.json",
+      "kind": "replaceable test output",
+      "bytes": 4988
+    },
+    {
+      "from": ".tools/station-wide-rice-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-rice-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 18647
+    },
+    {
+      "from": ".tools/station-wide-rice-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-rice-full.png",
+      "kind": "replaceable test output",
+      "bytes": 246787
+    },
+    {
+      "from": ".tools/station-wide-rice-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-rice-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 18822
+    },
+    {
+      "from": ".tools/station-wide-rice-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-rice-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 18962
+    },
+    {
+      "from": ".tools/station-wide-rice-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-rice-working.png",
+      "kind": "replaceable test output",
+      "bytes": 18902
+    },
+    {
+      "from": ".tools/station-wide-sink-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-sink-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 21757
+    },
+    {
+      "from": ".tools/station-wide-sink-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-sink-full.png",
+      "kind": "replaceable test output",
+      "bytes": 221450
+    },
+    {
+      "from": ".tools/station-wide-sink-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-sink-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 22142
+    },
+    {
+      "from": ".tools/station-wide-sink-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-sink-working.png",
+      "kind": "replaceable test output",
+      "bytes": 22079
+    },
+    {
+      "from": ".tools/station-wide-soda-empty.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-soda-empty.png",
+      "kind": "replaceable test output",
+      "bytes": 18311
+    },
+    {
+      "from": ".tools/station-wide-soda-full.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-soda-full.png",
+      "kind": "replaceable test output",
+      "bytes": 241141
+    },
+    {
+      "from": ".tools/station-wide-soda-loaded.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-soda-loaded.png",
+      "kind": "replaceable test output",
+      "bytes": 18375
+    },
+    {
+      "from": ".tools/station-wide-soda-ready.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-soda-ready.png",
+      "kind": "replaceable test output",
+      "bytes": 18351
+    },
+    {
+      "from": ".tools/station-wide-soda-working.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/station-wide-soda-working.png",
+      "kind": "replaceable test output",
+      "bytes": 18234
+    },
+    {
+      "from": ".tools/target-after-736-board.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-after-736-board.png",
+      "kind": "replaceable test output",
+      "bytes": 16517
+    },
+    {
+      "from": ".tools/target-after-736-pantry.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-after-736-pantry.png",
+      "kind": "replaceable test output",
+      "bytes": 19806
+    },
+    {
+      "from": ".tools/target-after-736-rack.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-after-736-rack.png",
+      "kind": "replaceable test output",
+      "bytes": 20928
+    },
+    {
+      "from": ".tools/target-after-844-board.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-after-844-board.png",
+      "kind": "replaceable test output",
+      "bytes": 16697
+    },
+    {
+      "from": ".tools/target-after-844-pantry.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-after-844-pantry.png",
+      "kind": "replaceable test output",
+      "bytes": 19774
+    },
+    {
+      "from": ".tools/target-after-844-rack.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-after-844-rack.png",
+      "kind": "replaceable test output",
+      "bytes": 20950
+    },
+    {
+      "from": ".tools/target-before-736-board.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-before-736-board.png",
+      "kind": "replaceable test output",
+      "bytes": 17194
+    },
+    {
+      "from": ".tools/target-before-736-pantry.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-before-736-pantry.png",
+      "kind": "replaceable test output",
+      "bytes": 20308
+    },
+    {
+      "from": ".tools/target-before-736-rack.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-before-736-rack.png",
+      "kind": "replaceable test output",
+      "bytes": 20516
+    },
+    {
+      "from": ".tools/target-before-844-board.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-before-844-board.png",
+      "kind": "replaceable test output",
+      "bytes": 17264
+    },
+    {
+      "from": ".tools/target-before-844-pantry.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-before-844-pantry.png",
+      "kind": "replaceable test output",
+      "bytes": 20314
+    },
+    {
+      "from": ".tools/target-before-844-rack.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-before-844-rack.png",
+      "kind": "replaceable test output",
+      "bytes": 20680
+    },
+    {
+      "from": ".tools/target-full-after-736.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-full-after-736.png",
+      "kind": "replaceable test output",
+      "bytes": 224701
+    },
+    {
+      "from": ".tools/target-full-after-844.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-full-after-844.png",
+      "kind": "replaceable test output",
+      "bytes": 251555
+    },
+    {
+      "from": ".tools/target-full-before-736.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-full-before-736.png",
+      "kind": "replaceable test output",
+      "bytes": 224009
+    },
+    {
+      "from": ".tools/target-full-before-844.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/target-full-before-844.png",
+      "kind": "replaceable test output",
+      "bytes": 250194
+    },
+    {
+      "from": ".tools/third-table-coop-after.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-after.png",
+      "kind": "replaceable test output",
+      "bytes": 138291
+    },
+    {
+      "from": ".tools/third-table-coop-bubu-lift.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-bubu-lift.png",
+      "kind": "replaceable test output",
+      "bytes": 212479
+    },
+    {
+      "from": ".tools/third-table-coop-dudu-lift.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-dudu-lift.png",
+      "kind": "replaceable test output",
+      "bytes": 211575
+    },
+    {
+      "from": ".tools/third-table-coop-final-prep-table.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-final-prep-table.png",
+      "kind": "replaceable test output",
+      "bytes": 210584
+    },
+    {
+      "from": ".tools/third-table-coop-final-wide.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-final-wide.png",
+      "kind": "replaceable test output",
+      "bytes": 206744
+    },
+    {
+      "from": ".tools/third-table-coop-final.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-final.png",
+      "kind": "replaceable test output",
+      "bytes": 138725
+    },
+    {
+      "from": ".tools/third-table-coop-front-carry.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-front-carry.png",
+      "kind": "replaceable test output",
+      "bytes": 211255
+    },
+    {
+      "from": ".tools/third-table-coop-front-service.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-front-service.png",
+      "kind": "replaceable test output",
+      "bytes": 211496
+    },
+    {
+      "from": ".tools/third-table-coop-proof-narrow.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-proof-narrow.png",
+      "kind": "replaceable test output",
+      "bytes": 211955
+    },
+    {
+      "from": ".tools/third-table-coop-wide.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-coop-wide.png",
+      "kind": "replaceable test output",
+      "bytes": 206658
+    },
+    {
+      "from": ".tools/third-table-solo-film-front.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-film-front.png",
+      "kind": "replaceable test output",
+      "bytes": 236529
+    },
+    {
+      "from": ".tools/third-table-solo-film.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-film.png",
+      "kind": "replaceable test output",
+      "bytes": 236436
+    },
+    {
+      "from": ".tools/third-table-solo-final-narrow.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-final-narrow.png",
+      "kind": "replaceable test output",
+      "bytes": 201555
+    },
+    {
+      "from": ".tools/third-table-solo-front-carry.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-front-carry.png",
+      "kind": "replaceable test output",
+      "bytes": 236215
+    },
+    {
+      "from": ".tools/third-table-solo-narrow.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-narrow.png",
+      "kind": "replaceable test output",
+      "bytes": 201672
+    },
+    {
+      "from": ".tools/third-table-solo-proof.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-proof.png",
+      "kind": "replaceable test output",
+      "bytes": 236373
+    },
+    {
+      "from": ".tools/third-table-solo-solo-brown.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-solo-brown.png",
+      "kind": "replaceable test output",
+      "bytes": 231918
+    },
+    {
+      "from": ".tools/third-table-solo-solo-bubu.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-solo-bubu.png",
+      "kind": "replaceable test output",
+      "bytes": 138640
+    },
+    {
+      "from": ".tools/third-table-solo-solo-dudu.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-solo-dudu.png",
+      "kind": "replaceable test output",
+      "bytes": 138420
+    },
+    {
+      "from": ".tools/third-table-solo-station-solo.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/third-table-solo-station-solo.png",
+      "kind": "replaceable test output",
+      "bytes": 231156
+    },
+    {
+      "from": ".tools/three-actual.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/three-actual.png",
+      "kind": "replaceable test output",
+      "bytes": 129485
+    },
+    {
+      "from": ".tools/touch-chop-after.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-after.png",
+      "kind": "replaceable test output",
+      "bytes": 150722
+    },
+    {
+      "from": ".tools/touch-chop-bubu-lift.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-bubu-lift.png",
+      "kind": "replaceable test output",
+      "bytes": 247911
+    },
+    {
+      "from": ".tools/touch-chop-dudu-lift.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-dudu-lift.png",
+      "kind": "replaceable test output",
+      "bytes": 212892
+    },
+    {
+      "from": ".tools/touch-chop-film-front.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-film-front.png",
+      "kind": "replaceable test output",
+      "bytes": 241752
+    },
+    {
+      "from": ".tools/touch-chop-film.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-film.png",
+      "kind": "replaceable test output",
+      "bytes": 241658
+    },
+    {
+      "from": ".tools/touch-chop-final-narrow.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-final-narrow.png",
+      "kind": "replaceable test output",
+      "bytes": 206463
+    },
+    {
+      "from": ".tools/touch-chop-final-prep-table.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-final-prep-table.png",
+      "kind": "replaceable test output",
+      "bytes": 215902
+    },
+    {
+      "from": ".tools/touch-chop-final-wide.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-final-wide.png",
+      "kind": "replaceable test output",
+      "bytes": 243763
+    },
+    {
+      "from": ".tools/touch-chop-final.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-final.png",
+      "kind": "replaceable test output",
+      "bytes": 152268
+    },
+    {
+      "from": ".tools/touch-chop-front-carry.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-front-carry.png",
+      "kind": "replaceable test output",
+      "bytes": 215986
+    },
+    {
+      "from": ".tools/touch-chop-front-service.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-front-service.png",
+      "kind": "replaceable test output",
+      "bytes": 247979
+    },
+    {
+      "from": ".tools/touch-chop-narrow.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-narrow.png",
+      "kind": "replaceable test output",
+      "bytes": 207797
+    },
+    {
+      "from": ".tools/touch-chop-proof-narrow.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-proof-narrow.png",
+      "kind": "replaceable test output",
+      "bytes": 217182
+    },
+    {
+      "from": ".tools/touch-chop-proof.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-proof.png",
+      "kind": "replaceable test output",
+      "bytes": 242370
+    },
+    {
+      "from": ".tools/touch-chop-solo-brown.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-solo-brown.png",
+      "kind": "replaceable test output",
+      "bytes": 237787
+    },
+    {
+      "from": ".tools/touch-chop-solo-bubu.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-solo-bubu.png",
+      "kind": "replaceable test output",
+      "bytes": 143151
+    },
+    {
+      "from": ".tools/touch-chop-solo-dudu.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-solo-dudu.png",
+      "kind": "replaceable test output",
+      "bytes": 143827
+    },
+    {
+      "from": ".tools/touch-chop-station-coop.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-station-coop.png",
+      "kind": "replaceable test output",
+      "bytes": 243489
+    },
+    {
+      "from": ".tools/touch-chop-station-solo.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-station-solo.png",
+      "kind": "replaceable test output",
+      "bytes": 236920
+    },
+    {
+      "from": ".tools/touch-chop-wide.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-chop-wide.png",
+      "kind": "replaceable test output",
+      "bytes": 243476
+    },
+    {
+      "from": ".tools/touch-shift-coop-after.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-after.json",
+      "kind": "replaceable test output",
+      "bytes": 1392
+    },
+    {
+      "from": ".tools/touch-shift-coop-after.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-after.png",
+      "kind": "replaceable test output",
+      "bytes": 143010
+    },
+    {
+      "from": ".tools/touch-shift-coop-before.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-before.json",
+      "kind": "replaceable test output",
+      "bytes": 1268
+    },
+    {
+      "from": ".tools/touch-shift-coop-before.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-before.png",
+      "kind": "replaceable test output",
+      "bytes": 143193
+    },
+    {
+      "from": ".tools/touch-shift-coop-bubu-lift.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-bubu-lift.json",
+      "kind": "replaceable test output",
+      "bytes": 1488
+    },
+    {
+      "from": ".tools/touch-shift-coop-bubu-lift.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-bubu-lift.png",
+      "kind": "replaceable test output",
+      "bytes": 243815
+    },
+    {
+      "from": ".tools/touch-shift-coop-dudu-lift.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-dudu-lift.json",
+      "kind": "replaceable test output",
+      "bytes": 1488
+    },
+    {
+      "from": ".tools/touch-shift-coop-dudu-lift.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-dudu-lift.png",
+      "kind": "replaceable test output",
+      "bytes": 209442
+    },
+    {
+      "from": ".tools/touch-shift-coop-final-prep-table.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-final-prep-table.json",
+      "kind": "replaceable test output",
+      "bytes": 1488
+    },
+    {
+      "from": ".tools/touch-shift-coop-final-prep-table.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-final-prep-table.png",
+      "kind": "replaceable test output",
+      "bytes": 208069
+    },
+    {
+      "from": ".tools/touch-shift-coop-final-wide.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-final-wide.json",
+      "kind": "replaceable test output",
+      "bytes": 1488
+    },
+    {
+      "from": ".tools/touch-shift-coop-final-wide.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-final-wide.png",
+      "kind": "replaceable test output",
+      "bytes": 240255
+    },
+    {
+      "from": ".tools/touch-shift-coop-final.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-final.json",
+      "kind": "replaceable test output",
+      "bytes": 1392
+    },
+    {
+      "from": ".tools/touch-shift-coop-final.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-final.png",
+      "kind": "replaceable test output",
+      "bytes": 143549
+    },
+    {
+      "from": ".tools/touch-shift-coop-front-carry.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-front-carry.json",
+      "kind": "replaceable test output",
+      "bytes": 1488
+    },
+    {
+      "from": ".tools/touch-shift-coop-front-carry.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-front-carry.png",
+      "kind": "replaceable test output",
+      "bytes": 209551
+    },
+    {
+      "from": ".tools/touch-shift-coop-front-service.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-front-service.json",
+      "kind": "replaceable test output",
+      "bytes": 1488
+    },
+    {
+      "from": ".tools/touch-shift-coop-front-service.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-front-service.png",
+      "kind": "replaceable test output",
+      "bytes": 244455
+    },
+    {
+      "from": ".tools/touch-shift-coop-proof-narrow.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-proof-narrow.json",
+      "kind": "replaceable test output",
+      "bytes": 1488
+    },
+    {
+      "from": ".tools/touch-shift-coop-proof-narrow.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-proof-narrow.png",
+      "kind": "replaceable test output",
+      "bytes": 209218
+    },
+    {
+      "from": ".tools/touch-shift-coop-wide.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-wide.json",
+      "kind": "replaceable test output",
+      "bytes": 1487
+    },
+    {
+      "from": ".tools/touch-shift-coop-wide.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-coop-wide.png",
+      "kind": "replaceable test output",
+      "bytes": 239441
+    },
+    {
+      "from": ".tools/touch-shift-solo-film-front.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-film-front.json",
+      "kind": "replaceable test output",
+      "bytes": 1476
+    },
+    {
+      "from": ".tools/touch-shift-solo-film-front.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-film-front.png",
+      "kind": "replaceable test output",
+      "bytes": 248479
+    },
+    {
+      "from": ".tools/touch-shift-solo-film.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-film.json",
+      "kind": "replaceable test output",
+      "bytes": 1476
+    },
+    {
+      "from": ".tools/touch-shift-solo-film.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-film.png",
+      "kind": "replaceable test output",
+      "bytes": 247488
+    },
+    {
+      "from": ".tools/touch-shift-solo-final-narrow.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-final-narrow.json",
+      "kind": "replaceable test output",
+      "bytes": 1476
+    },
+    {
+      "from": ".tools/touch-shift-solo-final-narrow.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-final-narrow.png",
+      "kind": "replaceable test output",
+      "bytes": 218218
+    },
+    {
+      "from": ".tools/touch-shift-solo-front-carry.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-front-carry.json",
+      "kind": "replaceable test output",
+      "bytes": 1476
+    },
+    {
+      "from": ".tools/touch-shift-solo-front-carry.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-front-carry.png",
+      "kind": "replaceable test output",
+      "bytes": 248594
+    },
+    {
+      "from": ".tools/touch-shift-solo-narrow.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-narrow.json",
+      "kind": "replaceable test output",
+      "bytes": 1476
+    },
+    {
+      "from": ".tools/touch-shift-solo-narrow.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-narrow.png",
+      "kind": "replaceable test output",
+      "bytes": 218028
+    },
+    {
+      "from": ".tools/touch-shift-solo-proof.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-proof.json",
+      "kind": "replaceable test output",
+      "bytes": 1476
+    },
+    {
+      "from": ".tools/touch-shift-solo-proof.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-proof.png",
+      "kind": "replaceable test output",
+      "bytes": 249200
+    },
+    {
+      "from": ".tools/touch-shift-solo-solo-brown.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-solo-brown.json",
+      "kind": "replaceable test output",
+      "bytes": 1476
+    },
+    {
+      "from": ".tools/touch-shift-solo-solo-brown.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-solo-brown.png",
+      "kind": "replaceable test output",
+      "bytes": 244944
+    },
+    {
+      "from": ".tools/touch-shift-solo-solo-bubu.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-solo-bubu.json",
+      "kind": "replaceable test output",
+      "bytes": 1380
+    },
+    {
+      "from": ".tools/touch-shift-solo-solo-bubu.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-solo-bubu.png",
+      "kind": "replaceable test output",
+      "bytes": 152376
+    },
+    {
+      "from": ".tools/touch-shift-solo-solo-dudu.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-solo-dudu.json",
+      "kind": "replaceable test output",
+      "bytes": 1380
+    },
+    {
+      "from": ".tools/touch-shift-solo-solo-dudu.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-solo-dudu.png",
+      "kind": "replaceable test output",
+      "bytes": 152969
+    },
+    {
+      "from": ".tools/touch-shift-solo-station-solo.json",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-station-solo.json",
+      "kind": "replaceable test output",
+      "bytes": 1475
+    },
+    {
+      "from": ".tools/touch-shift-solo-station-solo.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/touch-shift-solo-station-solo.png",
+      "kind": "replaceable test output",
+      "bytes": 244651
+    },
+    {
+      "from": ".tools/v3-front.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/v3-front.png",
+      "kind": "replaceable test output",
+      "bytes": 168720
+    },
+    {
+      "from": ".tools/v3-service.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/v3-service.png",
+      "kind": "replaceable test output",
+      "bytes": 175996
+    },
+    {
+      "from": ".tools/v3-side.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/v3-side.png",
+      "kind": "replaceable test output",
+      "bytes": 163764
+    },
+    {
+      "from": ".tools/webgl-cafe.png",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/old-test-output/webgl-cafe.png",
+      "kind": "replaceable test output",
+      "bytes": 137985
+    },
+    {
+      "from": ".tools/go",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/.tools/go",
+      "kind": "obsolete local cache",
+      "bytes": 240208599
+    },
+    {
+      "from": ".tools/go.tgz",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/.tools/go.tgz",
+      "kind": "obsolete local cache",
+      "bytes": 68231011
+    },
+    {
+      "from": ".tools/npm-cache",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/.tools/npm-cache",
+      "kind": "obsolete local cache",
+      "bytes": 31339564
+    },
+    {
+      "from": ".DS_Store",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/.DS_Store",
+      "kind": "obsolete local cache",
+      "bytes": 10244
+    },
+    {
+      "from": "public/.DS_Store",
+      "to": "/Users/sackvo8z/.Trash/Little Kitchen cleanup 2026-12-06T18-19-49-954Z/public/.DS_Store",
+      "kind": "obsolete local cache",
+      "bytes": 6148
+    }
+  ]
+}

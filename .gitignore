@@ -1,0 +1,13 @@
+.tools/
+.godot/
+build/
+*.p12
+*.mobileprovision
+.env
+node_modules/
+
+.DS_Store
+test-output/
+assets-source/**/*.glb
+assets-source/**/*.png
+assets-source/**/__pycache__/
